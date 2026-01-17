@@ -3,5 +3,13 @@
 .chatbox {
 
     height: 450px;
+    display: flex;
+    flex-direction: column;
 
+}
+
+#messages {
+    height: 35em;
+    flex: 1 1 auto;
+    overflow-y: auto;
 }
